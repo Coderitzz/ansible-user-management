@@ -1,0 +1,7 @@
+# Never commit these
+*.vault_pass
+.vault_pass
+~/.vault_pass
+*.swp
+*.retry
+.ansible/
