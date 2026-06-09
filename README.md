@@ -36,4 +36,4 @@ ansible-playbook -i inventory.ini site.yml \
   --vault-password-file ~/.vault_pass
 
 ## Author
-Your Name | LinkedIn: linkedin.com/in/yourprofile
+Ritish Atak | LinkedIn: linkedin.com/in/ritish-atak
